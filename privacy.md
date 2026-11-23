@@ -1,6 +1,6 @@
 # cuebo 隐私政策 / Privacy Policy
 
-更新日期 / Updated: 2026-11-10
+更新日期 / Updated: 2026-11-23
 
 ## 简体中文
 
@@ -18,7 +18,13 @@ cuebo 是可配置模型、能力、插件和 Skill 的个人 AI 助理。使用
 
 ### 设备权限与浏览器
 
-日历、家庭设备、位置、照片、麦克风和语音识别等能力只在你启用或请求相应功能并授予系统权限后使用。相关结果在你要求 Agent 处理时可能进入发送给模型的对话内容。内置浏览器会在设备上保存网站数据（包括登录状态）；访问的网站可能按各自政策收集信息。你可以在 iOS 设置中撤销系统权限。
+日历、家庭设备、健康、位置、照片、麦克风和语音识别等能力只在你启用或请求相应功能并授予系统权限后使用。相关结果在你要求 Agent 处理时可能进入发送给模型的对话内容。内置浏览器会在设备上保存网站数据（包括登录状态）；访问的网站可能按各自政策收集信息。你可以在 iOS 设置中撤销系统权限。
+
+### 帮助改进与故障诊断
+
+“帮助改进”默认开启，可随时在“设置 → 关于”中关闭。开启时，cuebo 使用 Google Firebase Analytics 统计引导进度、功能使用、模型服务商类别、Agent 运行结果与耗时、工具类别等信息；使用 Firebase Crashlytics 收集崩溃堆栈、设备和系统信息、有限的故障分类及相关操作记录，以改进稳定性。Google Analytics 会使用应用安装实例标识符，也可能根据经过处理的网络地址推断大致地区。我们不会主动把对话内容、附件、API Key、网址、文件名或原始错误文本写入分析事件或故障报告。
+
+关闭“帮助改进”后，应用停止后续使用统计和故障上报，并删除设备上尚未发送的 Crashlytics 报告；崩溃收集设置在下次启动后完全生效。已发送给 Google 的信息受其数据保留设置和政策约束。如需请求协助处理这些数据，请通过下方邮箱联系我们。更多信息见 [Firebase 隐私与安全说明](https://firebase.google.com/support/privacy)。
 
 ### 保留和控制
 
@@ -40,7 +46,13 @@ The app can download Skills, plugins, and UI components you select from GitHub. 
 
 ### Device permissions and browser
 
-Calendar, Home, location, photo, microphone, and speech recognition features are used only after you enable or request them and grant the relevant system permission. Results may become part of a model request when you ask the Agent to use them. The built-in browser stores website data, including sign-in state, on your device. Websites may collect information under their own policies. You can revoke device permissions in iOS Settings.
+Calendar, Home, health, location, photo, microphone, and speech recognition features are used only after you enable or request them and grant the relevant system permission. Results may become part of a model request when you ask the Agent to use them. The built-in browser stores website data, including sign-in state, on your device. Websites may collect information under their own policies. You can revoke device permissions in iOS Settings.
+
+### Product analytics and diagnostics
+
+“Help Improve” is on by default and can be turned off at any time in Settings → About. While enabled, cuebo uses Google Firebase Analytics to measure onboarding progress, feature use, model provider category, Agent run outcomes and duration, and tool categories. Firebase Crashlytics collects crash stacks, device and OS information, limited issue categories, and related action breadcrumbs to improve reliability. Google Analytics uses an app instance identifier and may derive an approximate region from processed network information. We do not deliberately include conversation content, attachments, API keys, URLs, file names, or raw error messages in analytics events or crash reports.
+
+Turning off “Help Improve” stops subsequent usage statistics and error reporting and deletes unsent Crashlytics reports on the device. The crash collection setting takes full effect after the next app launch. Information already sent to Google is subject to its data retention settings and policies. Contact us using the address below for help with data requests. See [Firebase Privacy and Security](https://firebase.google.com/support/privacy) for more information.
 
 ### Retention and choices
 
