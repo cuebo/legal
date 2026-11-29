@@ -1,6 +1,6 @@
 # cuebo 隐私政策 / Privacy Policy
 
-更新日期 / Updated: 2026-11-23
+更新日期 / Updated: 2026-11-29
 
 ## 简体中文
 
@@ -15,6 +15,14 @@ cuebo 是可配置模型、能力、插件和 Skill 的个人 AI 助理。使用
 发起对话时，应用会将当前对话所需的文字、你提供的附件，以及按配置启用的 Agent 指令、记忆和工具结果发送给你选择的模型服务商。模型服务商会收到调用所需的 API Key。模型服务商如何处理这些数据取决于其政策。你配置的 SSH、沙箱及其他外部服务也会收到执行相应操作所需的数据和凭据。
 
 应用可从 GitHub 下载你选择的 Skill、插件和界面组件。你安装的插件在启用并获得相应能力后，可访问被授权的系统能力或网络域名；插件及目标网站如何处理数据取决于其代码和政策。请只安装可信来源的内容。
+
+### Gmail 插件
+
+连接可选的 Gmail 插件时，Cuebo 向 Google 请求读取、撰写、发送和整理邮件及管理标签的权限。只有在你要求 Agent 执行 Gmail 任务时，应用才使用这些权限。搜索先返回邮件标识，任务需要时才读取内容。发送邮件、修改或删除草稿、改变标签和移入废纸篓均需你在应用内批准；Cuebo 不永久删除 Gmail 邮件。
+
+Gmail API 请求由设备直接发送给 Google。位于 oauth.myservers.plus 的 OAuth 中转服务只接收授权码并向 Google 换取或刷新令牌，不持久保存邮件或令牌。令牌返回 Cuebo 后保存在 iOS 钥匙串，直到你断开插件连接。
+
+当你让 Agent 处理 Gmail 时，所需工具结果可能包含邮件标题、正文或小型文本附件，并可能发送给你配置的模型服务商。请在连接前了解该服务商的数据政策。Cuebo 自身不将 Gmail 数据用于广告、销售或训练通用 AI 模型，并遵守 [Google Workspace 用户数据和开发者政策](https://developers.google.com/workspace/workspace-api-user-data-developer-policy) 的 Limited Use 要求。在插件设置中断开 Gmail 可删除本机令牌，也可在 Google 账号的第三方连接中撤销授权。此前已发送给模型服务商的数据由其政策管理。
 
 ### 设备权限与浏览器
 
@@ -43,6 +51,14 @@ Conversations, Agent settings, memory, plugins, Skills, and other workspace cont
 When you start a conversation, the app sends the text needed for that conversation, attachments you provide, and enabled Agent instructions, memory, and tool results to the model provider you select. The provider receives the API key needed for the request. Its handling of that information is governed by its own policy. SSH, sandbox, and other external services you configure receive the data and credentials needed to carry out the requested action.
 
 The app can download Skills, plugins, and UI components you select from GitHub. An enabled plugin may use authorized device capabilities or network domains. Data handling by plugins and destination sites depends on their code and policies; install content only from sources you trust.
+
+### Gmail plugin
+
+If you choose to connect the optional Gmail plugin, Cuebo asks Google for permission to read, compose, send and organize mail and manage labels. The app uses these permissions only for Gmail tasks you request. Searches return message identifiers first; content is read when the requested task needs it. Sending mail, changing or deleting drafts, changing labels and moving mail to Trash require your approval in the app. Cuebo does not permanently delete Gmail messages.
+
+Gmail API calls go directly from your device to Google. The OAuth relay at oauth.myservers.plus receives the authorization code and exchanges or refreshes tokens with Google. It does not persist your mail or tokens. Tokens are returned to Cuebo and stored in the iOS Keychain until you disconnect the plugin.
+
+When you ask an Agent to use Gmail, relevant tool results may include message headers, body text or small text attachments and may be sent to the model provider you configured. Review that provider's data practices before connecting. Cuebo itself does not use Gmail data for advertising, sell it, or use it to train or improve a general AI model. Cuebo's use of information received from Google Workspace APIs adheres to the [Google Workspace User Data and Developer Policy](https://developers.google.com/workspace/workspace-api-user-data-developer-policy), including its Limited Use requirements. Disconnect Gmail in the plugin settings to delete the device's tokens, or revoke Cuebo's access in your Google Account. Data previously sent to your selected model provider is handled under its policy.
 
 ### Device permissions and browser
 
